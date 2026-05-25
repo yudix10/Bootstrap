@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NOVA RAVENS — Bootstrap</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" tabindex="0">
+  <nav id="mainNav" class="navbar navbar-expand-lg navbar-dark fixed-top glass-nav">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="#top">
+        <img src="assets/logo.svg" alt="NOVA RAVENS" width="42" height="42"> NOVA RAVENS
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu" aria-label="Открыть меню">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMenu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#services">Услуги</a></li>
+          <li class="nav-item"><a class="nav-link" href="#team">Команда</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Галерея</a></li>
+          <li class="nav-item"><a class="nav-link" href="#news">Новости</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacts">Контакты</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="top">
+    <section class="hero-section d-flex align-items-center">
+      <div class="container py-5">
+        <div id="teamCarousel" class="carousel slide carousel-fade shadow-lg rounded-5 overflow-hidden" data-bs-ride="carousel">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#teamCarousel" data-bs-slide-to="0" class="active" aria-label="Слайд 1"></button>
+            <button type="button" data-bs-target="#teamCarousel" data-bs-slide-to="1" aria-label="Слайд 2"></button>
+            <button type="button" data-bs-target="#teamCarousel" data-bs-slide-to="2" aria-label="Слайд 3"></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item active hero-slide slide-one">
+              <div class="carousel-caption text-start">
+                <span class="badge rounded-pill text-bg-danger mb-3">CS2 / Valorant / Dota 2</span>
+                <h1 class="display-4 fw-bold">Киберспортивная команда Nova Ravens</h1>
+                <p class="lead">Тренировки, турниры, медиа и фан-сообщество в одной Bootstrap-вёрстке.</p>
+                <a class="btn btn-danger btn-lg" href="#contacts">Стать партнёром</a>
+              </div>
+            </div>
+            <div class="carousel-item hero-slide slide-two">
+              <div class="carousel-caption">
+                <h2 class="display-5 fw-bold">12 побед за сезон</h2>
+                <p>Стабильный рост рейтинга и командной формы.</p>
+              </div>
+            </div>
+            <div class="carousel-item hero-slide slide-three">
+              <div class="carousel-caption text-end">
+                <h2 class="display-5 fw-bold">Bootcamp 24/7</h2>
+                <p>Разбор демо, аналитика, медиа-дни и живые трансляции.</p>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#teamCarousel" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
+          <button class="carousel-control-next" type="button" data-bs-target="#teamCarousel" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5" id="services">
+      <div class="container">
+        <div class="text-center mb-4"><span class="badge text-bg-danger">Услуги</span><h2 class="section-title">Что делает команда</h2></div>
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-3"><div class="card h-100 esports-card"><div class="card-body"><h5 class="card-title">Тренировки</h5><p class="card-text">Индивидуальные и командные занятия с аналитиком.</p></div></div></div>
+          <div class="col-12 col-md-6 col-lg-3"><div class="card h-100 esports-card"><div class="card-body"><h5 class="card-title">Турниры</h5><p class="card-text">Участие в лигах, квалификациях и шоу-матчах.</p></div></div></div>
+          <div class="col-12 col-md-6 col-lg-3"><div class="card h-100 esports-card"><div class="card-body"><h5 class="card-title">Медиа</h5><p class="card-text">Контент для соцсетей, стримы и backstage.</p></div></div></div>
+          <div class="col-12 col-md-6 col-lg-3"><div class="card h-100 esports-card"><div class="card-body"><h5 class="card-title">Мерч</h5><p class="card-text">Форма команды, стикеры и фан-наборы.</p></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="team-zone py-5" id="team">
+      <div class="container">
+        <div class="text-center mb-4"><span class="badge text-bg-light">Состав</span><h2 class="section-title">Команда</h2></div>
+        <div class="row g-4">
+          <div class="col-6 col-lg-3"><div class="card player-card"><img src="assets/player-riko.svg" class="card-img-top" alt="Riko"><div class="card-body"><h5 class="card-title">Riko</h5><p class="card-text">Капитан / IGL</p><div class="btn-group btn-group-sm"><a class="btn btn-outline-light" href="#">VK</a><a class="btn btn-outline-light" href="#">TG</a></div></div></div></div>
+          <div class="col-6 col-lg-3"><div class="card player-card"><img src="assets/player-blaze.svg" class="card-img-top" alt="Blaze"><div class="card-body"><h5 class="card-title">Blaze</h5><p class="card-text">Снайпер</p><div class="btn-group btn-group-sm"><a class="btn btn-outline-light" href="#">VK</a><a class="btn btn-outline-light" href="#">TG</a></div></div></div></div>
+          <div class="col-6 col-lg-3"><div class="card player-card"><img src="assets/player-pixel.svg" class="card-img-top" alt="Pixel"><div class="card-body"><h5 class="card-title">Pixel</h5><p class="card-text">Support</p><div class="btn-group btn-group-sm"><a class="btn btn-outline-light" href="#">VK</a><a class="btn btn-outline-light" href="#">TG</a></div></div></div></div>
+          <div class="col-6 col-lg-3"><div class="card player-card"><img src="assets/player-storm.svg" class="card-img-top" alt="Storm"><div class="card-body"><h5 class="card-title">Storm</h5><p class="card-text">Entry fragger</p><div class="btn-group btn-group-sm"><a class="btn btn-outline-light" href="#">VK</a><a class="btn btn-outline-light" href="#">TG</a></div></div></div></div>
+        </div>
+
+        <div class="row align-items-center g-4 mt-5">
+          <div class="col-lg-5"><img src="assets/logo.svg" class="img-fluid rounded-5 shadow" alt="Логотип команды"></div>
+          <div class="col-lg-7">
+            <h3 class="fw-bold mb-4">Инфографика сезона</h3>
+            <div class="mb-3"><div class="d-flex justify-content-between"><span>Winrate</span><span>78%</span></div><div class="progress"><div class="progress-bar bg-danger" style="width:78%"></div></div></div>
+            <div class="mb-3"><div class="d-flex justify-content-between"><span>Teamplay</span><span>86%</span></div><div class="progress"><div class="progress-bar bg-danger" style="width:86%"></div></div></div>
+            <div class="mb-3"><div class="d-flex justify-content-between"><span>Reaction</span><span>91%</span></div><div class="progress"><div class="progress-bar bg-danger" style="width:91%"></div></div></div>
+            <div class="mb-3"><div class="d-flex justify-content-between"><span>Fan support</span><span>69%</span></div><div class="progress"><div class="progress-bar bg-danger" style="width:69%"></div></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5" id="gallery">
+      <div class="container">
+        <div class="text-center mb-4"><span class="badge text-bg-danger">Фото</span><h2 class="section-title">Галерея</h2></div>
+        <ul class="nav nav-pills justify-content-center gap-2 mb-4" id="galleryTabs" role="tablist">
+          <li class="nav-item"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#matches" type="button">Матчи</button></li>
+          <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#bootcamp" type="button">Bootcamp</button></li>
+          <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#fans" type="button">Фан-зона</button></li>
+        </ul>
+        <div class="tab-content">
+          <div class="tab-pane fade show active" id="matches"><div class="row g-3 gallery-row"></div></div>
+          <div class="tab-pane fade" id="bootcamp"><div class="row g-3 gallery-row"></div></div>
+          <div class="tab-pane fade" id="fans"><div class="row g-3 gallery-row"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 news-bg" id="news">
+      <div class="container">
+        <div class="text-center mb-4"><span class="badge text-bg-light">Апдейты</span><h2 class="section-title">Новости</h2></div>
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <div class="list-group shadow">
+              <a href="#" class="list-group-item list-group-item-action"><span class="badge text-bg-danger me-2">20 мая</span>Nova Ravens вышли в финал региональной лиги</a>
+              <a href="#" class="list-group-item list-group-item-action"><span class="badge text-bg-danger me-2">18 мая</span>Новая тренировочная база и обновлённая форма</a>
+              <a href="#" class="list-group-item list-group-item-action"><span class="badge text-bg-danger me-2">12 мая</span>Открыт набор в академию для молодых игроков</a>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="accordion" id="newsAccordion">
+              <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#n1">Ближайший матч</button></h2><div id="n1" class="accordion-collapse collapse show" data-bs-parent="#newsAccordion"><div class="accordion-body">Суббота, 19:00 — bo3 против Cyber Lynx.</div></div></div>
+              <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#n2">Трансляция</button></h2><div id="n2" class="accordion-collapse collapse" data-bs-parent="#newsAccordion"><div class="accordion-body">Стрим с аналитикой и розыгрышем мерча.</div></div></div>
+              <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#n3">Фан-встреча</button></h2><div id="n3" class="accordion-collapse collapse" data-bs-parent="#newsAccordion"><div class="accordion-body">Фото, автографы и мини-турнир для подписчиков.</div></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5" id="contacts">
+      <div class="container">
+        <div class="text-center mb-4"><span class="badge text-bg-danger">Связь</span><h2 class="section-title">Форма обратной связи</h2></div>
+        <form class="mx-auto contact-form card p-4 shadow-lg">
+          <div class="form-floating mb-3"><input class="form-control" id="name" placeholder="ФИО"><label for="name">ФИО</label></div>
+          <div class="form-floating mb-3"><input class="form-control" id="email" placeholder="Email"><label for="email">Email</label></div>
+          <div class="form-floating mb-3"><select class="form-select" id="topic"><option>Партнёрство</option><option>Тренировка</option><option>Фан-клуб</option></select><label for="topic">Тема</label></div>
+          <div class="form-floating mb-3"><textarea class="form-control" id="message" placeholder="Сообщение"></textarea><label for="message">Сообщение</label></div>
+          <button class="btn btn-danger btn-lg w-100" type="submit">Подписаться</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4 text-center text-white footer-bg">© 2026 NOVA RAVENS</footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

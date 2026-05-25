@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 620" role="img" aria-label="Игрок BYTE">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b26bff"/><stop offset="1" stop-color="#ff365d"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="520" height="620" rx="44" fill="#0d1328"/>
+<path d="M0 470c95-45 180-12 255-48 86-42 156-150 265-128v326H0z" fill="url(#g)" opacity=".2"/>
+<circle cx="260" cy="210" r="132" fill="#111a33" stroke="url(#g)" stroke-width="9" filter="url(#glow)"/>
+<path d="M140 210c20-105 223-129 250 8-54-22-92-45-132-89-32 40-72 66-118 81Z" fill="url(#g)" opacity=".9"/>
+<path d="M172 301c15 63 59 101 88 101s74-38 88-101c-54 24-120 24-176 0Z" fill="#f1c9b7"/>
+<path d="M132 405h256l58 155H74z" fill="#121a35" stroke="url(#g)" stroke-width="7"/>
+<path d="M187 438h146l31 92H156z" fill="url(#g)" opacity=".95"/>
+<rect x="162" y="250" width="196" height="34" rx="17" fill="#050816"/><rect x="184" y="256" width="54" height="14" rx="7" fill="#b26bff"/><rect x="282" y="256" width="54" height="14" rx="7" fill="#ff365d"/>
+<text x="260" y="75" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="44" font-weight="900">BYTE</text>
+<text x="260" y="526" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="38" font-weight="800">Тактик</text>
+<text x="260" y="570" text-anchor="middle" fill="#dce4ff" font-family="Arial, sans-serif" font-size="30">IGL</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" role="img" aria-label="Neon Vipers logo">
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff365d"/><stop offset=".5" stop-color="#7c3cff"/><stop offset="1" stop-color="#13f1ff"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="420" height="420" rx="72" fill="#0b1020"/>
+<path d="M210 38 338 92v96c0 88-49 151-128 194C131 339 82 276 82 188V92L210 38Z" fill="#111a33" stroke="url(#g)" stroke-width="14" filter="url(#glow)"/>
+<path d="M136 158c42-36 104-32 148 0-28 4-49 18-64 42 22-15 54-23 91-19-22 44-58 75-110 93l37 52-84-40 44-73c-28 8-51 25-68 50 1-47 16-81 45-105h-39Z" fill="url(#g)"/>
+<circle cx="245" cy="145" r="11" fill="#fff"/>
+<text x="210" y="378" text-anchor="middle" fill="#f7f7ff" font-size="38" font-family="Arial, sans-serif" font-weight="800">VIPERS</text>
+</svg>
